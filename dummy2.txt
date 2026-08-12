@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 changes in changes 
+=======
+this is the best thing I have ever done
+>>>>>>> new_1
